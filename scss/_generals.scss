@@ -1,0 +1,18 @@
+*{
+    margin:0 ;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+   font-family: "Livvic",sans-serif;
+   background-color: $clr-green;
+}
+
+.container{
+    max-width:1110px;
+    margin: 0 auto;
+    padding: 0 24px;
+}

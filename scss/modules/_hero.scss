@@ -1,0 +1,48 @@
+.hero-section{
+    background-image: url(../../images/step-img.svg);   
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+    background-position: calc(50% - 690px) top;
+
+}
+
+.hero{
+    padding-bottom: 250px;
+    @include Display($items: center, $justify: space-between, $gap: 0px);
+}
+.hero__title-wrapper{
+    width: 526px;
+}
+
+.hero__title{
+     @include TextStyle($FW: 700, $FS: 100px, $LH: 100px, $LS: 0px, $CLR: $clr-white);
+}
+
+.hero__title--change-color{
+  color:$clr-pink;  
+}
+
+.hero__text-wrapper{
+    width: 445px;    
+}
+
+.hero__text-line{
+    display: inline-block;  
+    width: 50px;
+    height: 4px;
+    background-color:$clr-lightblue;
+}
+
+.hero__text{
+     @include TextStyle($FW: 600, $FS: 18px, $LH: 28px, $LS: 0px, $CLR: $clr-white);
+
+}
+
+@media(max-width:664px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 256px;
+        background-position: center bottom;
+    }
+}

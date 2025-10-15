@@ -1,0 +1,97 @@
+.hero-content-wrapper {
+    height: 200px;
+    @include Display($items: center, $justify: space-between, $gap: 50px)
+}
+
+.hero__left-part--title {
+    @include TextStyle($FW: 700, $FS: 100px, $LH: 100px, $LS: 0px, $CLR: $clr-white)
+}
+
+.hero__left-part {
+    width: 635px;
+    height: 200px;
+}
+
+.hero__right-part {
+    width: 445px;
+    height: 195px;
+}
+
+.hero__left-part h1 span {
+    color: #F67E7E;
+}
+
+.hero-line {
+    display: inline-block;
+    width: 50px;
+    height: 4px;
+    background-color: #79C8C7;
+    margin-bottom: 79px;
+}
+
+.hero__right-part--text {
+    @include TextStyle($FW: 600, $FS: 18px, $LH: 28px, $LS: 0px, $CLR: $clr-white)
+}
+
+.hero-section {
+    background-image: url("../../images/hero-bg-1.svg");
+    background-repeat: no-repeat;
+    background-position: calc(50% - 759px) 0;
+    background-size: 200px 200px;
+}
+
+.hero {
+    padding-bottom: 250px;
+    display: flex;
+    justify-content: space-between;
+    background-image: url("../../images/hero-bg-2.svg");
+    background-repeat: no-repeat;
+    background-size: 358px 100px;
+    background-position: right bottom;
+}
+
+@media(max-width:640px) {
+    .hero-content-wrapper {
+        width: 327px;
+        height: 210px;
+        margin: 0 auto;
+        @include Display($items: center, $justify: center, $gap: 0px);
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero__left-part {
+        width: 327px;
+        height: 80px;
+    }
+
+    .hero__right-part {
+        width: 327px;
+        height: 112px;
+    }
+
+    .hero__left-part--title {
+        text-align: center;
+        @include TextStyle($FW: 700, $FS: 40px, $LH: 40px, $LS: 0px, $CLR: $clr-white);
+    }
+
+    .hero-line {
+        display: none;
+    }
+
+    .hero__right-part--text {
+        margin-top: 18px;
+        @include TextStyle($FW: 600, $FS: 15px, $LH: 28px, $LS: 0px, $CLR: $clr-white)
+    }
+
+    .hero {
+        padding-bottom: 300px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        background-image: url("../../images/hero-bg-2.svg");
+        background-repeat: no-repeat;
+        background-size: 630px 200px;
+        background-position: bottom center;
+    }
+}
